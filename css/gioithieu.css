@@ -1,0 +1,160 @@
+@page {
+        size: A4;
+        margin: 0;
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        color: var(--text-main);
+        line-height: 1.7;
+        margin: 0;
+        padding: 0;
+        background-color: var(--white);
+    }
+
+    /* Hero Section */
+    .hero {
+        background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+        color: var(--white);
+        padding: 80px 60px;
+        text-align: left;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        top: -50px;
+        right: -50px;
+        width: 300px;
+        height: 300px;
+        background: var(--accent);
+        opacity: 0.1;
+        border-radius: 50%;
+    }
+
+    .hero h1 {
+        font-size: 36pt;
+        font-weight: 700;
+        margin: 0;
+        letter-spacing: -1px;
+        text-transform: uppercase;
+    }
+
+    .hero p {
+        font-size: 16pt;
+        font-weight: 300;
+        opacity: 0.9;
+        margin-top: 10px;
+        border-left: 4px solid var(--accent);
+        padding-left: 20px;
+    }
+
+    /* Main Content */
+    .content-wrapper {
+        padding: 50px 60px;
+    }
+
+    .intro-text {
+        font-size: 13pt;
+        color: var(--text-main);
+        margin-bottom: 50px;
+        text-align: justify;
+    }
+
+    .section-title {
+        display: flex;
+        align-items: center;
+        margin-top: 40px;
+        margin-bottom: 25px;
+		font-size: 25px;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+        font-weight: 700;
+        color: var(--primary);
+        margin: 0;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .section-title .line {
+        flex-grow: 1;
+        height: 2px;
+        background: #e2e8f0;
+        margin-left: 20px;
+		font-size: 25px;
+    }
+
+    /* Product Cards */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .card {
+        background: var(--bg-light);
+        padding: 25px;
+        border-radius: 12px;
+        border-bottom: 4px solid transparent;
+        transition: all 0.3s ease;
+    }
+
+    .card:hover {
+        border-bottom-color: var(--accent);
+        transform: translateY(-5px);
+    }
+
+    .card h3 {
+        color: var(--accent);
+        font-size: 20pt;
+        margin-top: 0;
+    }
+
+    .card p {
+        font-size: 15pt;
+        color: var(--text-light);
+        margin-bottom: 0;
+    }
+
+    /* Values Section */
+    .values-box {
+        background: #eff6ff;
+        padding: 40px;
+        border-radius: 16px;
+        margin: 50px 0;
+        border-left: 8px solid var(--accent);
+    }
+
+    .values-box h2 {
+        color: var(--primary);
+        margin-top: 0;
+    }
+
+    /* Footer */
+    .footer {
+        background: var(--bg-light);
+        padding: 40px 60px;
+        text-align: center;
+        border-top: 1px solid #e2e8f0;
+    }
+
+    .footer-logo {
+        font-weight: 700;
+        font-size: 20pt;
+        color: var(--primary);
+        margin-bottom: 15px;
+    }
+
+    .contact-info {
+        font-size: 15pt;
+        color: var(--text-light);
+    }
+
+    strong {
+        color: var(--primary);
+    }

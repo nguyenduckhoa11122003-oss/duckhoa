@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Tin tức - SELFCARE LAPTOP</title>
+    <link rel="shortcut icon" href="img/favicon.ico" />
+
+    <!-- Load font awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+        crossorigin="anonymous">
+
+    <!-- our files -->
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/topnav.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/taikhoan.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/tintuc.css">
+
+    <!-- js -->
+    <script src="data/products.js"></script>
+	<script src="js/dungchung.js"></script>
+    <script>
+        window.onload = function () {
+            khoiTao();
+            // thêm tags (từ khóa) vào khung tìm kiếm
+            var tags = ["ASUS", "ACER", "Lenovo", "DELL", "HP"];
+            for (var t of tags) addTags(t, "index.html?search=" + t);
+        }
+    </script>
+
+</head>
+
+<body>
+    <script> addTopNav();</script>
+
+    <section style="min-height: 85vh">
+        <script> addHeader(); </script>
+
+        <div class="body-tintuc">
+            <div class="tintuc-info">
+                <a href="https://hanoimoi.vn/thi-truong-may-tinh-ca-nhan-se-bung-no-trong-nam-2025-690323.html" target="_blank">
+                    <img src="img/tintuc/tintuc1.jpeg">
+                    <h2>Thị trường máy tính cá nhân sẽ bùng nổ trong năm 2025</h2>
+                </a>
+                <br/>
+                <h5>Hà Nội mới &emsp;3 giờ</h5>
+            </div>
+            <div class="tintuc-info">
+                <a href="https://quangtin.com/blogs/tin-tuc/cap-nhat-xu-huong-may-tinh-doanh-nghiep-cuoi-2025-dau-2026" target="_blank">
+                    <img src="img/tintuc/tintuc2.png">
+                    <h2>Cập Nhật Xu Hướng Máy Tính Doanh Nghiệp Cuối 2025 – Đầu 2026</h2>
+                </a>
+                <br/>
+                <h5>Quảng tin &emsp; 6 giờ</h5>
+            </div>
+            <div class="tintuc-info">
+                <a href="https://www.dienmayxanh.com/kinh-nghiem-hay/nen-mua-laptop-cua-hang-nao-1098349" target="_blank">
+                    <img src="img/tintuc/tintuc3.jpg">
+                    <h2>Nên mua laptop hãng nào tốt nhất 2025? Top 10 laptop đáng mua nhất</h2>
+                </a>
+                <br/>
+                <h5>Điện máy xanh &emsp; 6 giờ</h5>
+            </div>
+            <div class="tintuc-info">
+                <a href="https://toplist.vn/top-list/thuong-hieu-laptop-tot-nhat-the-gioi-3119.htm" target="_blank">
+                    <img src="img/tintuc/tintuc4.jpg">
+                    <h2>Top 10 Thương hiệu laptop tốt nhất thế giới</h2>
+                </a>
+                <br/>
+                <h5>Toplist &emsp; 13 giờ</h5>
+            </div>
+            <div class="tintuc-info" style="border-bottom: 0;">
+                <a href="https://quantrimang.com/cong-nghe/9-yeu-to-can-chu-y-khi-mua-laptop-109346" target="_blank">
+                    <img src="img/tintuc/tintuc5.jpg" height="148px" width="224px;">
+                    <h2>9 yếu tố cần chú ý khi mua laptop</h2>
+                </a>
+                <br/>
+                <h5>Quản trị mạng &emsp; 9 giờ</h5>
+            </div> 
+
+        </div>
+
+    </section>
+
+    <script> addContainTaiKhoan(); </script>
+
+    <div class="footer">
+        <script>addFooter();</script>
+        
+    </div>
+
+    <i class="fa fa-arrow-up" id="goto-top-page" onclick="gotoTop()"></i>
+
+</body>
+
+</html>
